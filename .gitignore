@@ -1,5 +1,14 @@
 # secrets
 .env
+.env.*
+!.env.example
+
+# inventory website: server-only files (API key, password hash, database, logs)
+config.php
+*.sqlite
+*.sqlite3
+*.db
+error_log
 
 # Python
 .venv/
@@ -9,7 +18,7 @@ __pycache__/
 *.egg-info/
 
 # app data (camera settings, saved captures, printed labels)
-# data/
+data/
 
 # editors / OS
 .*.swp
@@ -17,3 +26,5 @@ __pycache__/
 .vscode/
 .idea/
 .DS_Store
+
+claude/

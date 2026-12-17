@@ -1,4 +1,4 @@
-/* Same look as the inventory website (references/current UI/styles/main.css):
+/* Same look as the inventory website (references/remote-web/styles/main.css):
    white, light gray borders, black primary buttons. */
 * { box-sizing: border-box; }
 html, body { height: 100%; }

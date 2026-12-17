@@ -250,11 +250,6 @@ def decode_frame(img: np.ndarray, thorough: bool = False, frame_id: int | None =
     return merge(found)
 
 
-def decode_frames(frames: Iterable[np.ndarray], thorough: bool = False) -> list[Code]:
-    """All codes across several frames of the same scene (e.g. a 2 second scan)."""
-    return merge(c for i, f in enumerate(frames) for c in decode_frame(f, thorough, frame_id=i))
-
-
 # ---------------------------------------------------------------- which reads to trust
 
 def _center(c: Code) -> tuple[float, float] | None:

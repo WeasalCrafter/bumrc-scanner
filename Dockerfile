@@ -14,7 +14,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY pyproject.toml ./
 COPY scanner/ scanner/
 COPY tests/ tests/
-COPY references/ references/
+COPY references/captures/ references/captures/
 
 ENV DATA_DIR=/data \
     HOST=127.0.0.1 \

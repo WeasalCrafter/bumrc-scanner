@@ -1,6 +1,4 @@
 <?php
-var_dump(in_array('sqlite', PDO::getAvailableDrivers(), true));
-
 require __DIR__ . '/auth.php';
 require __DIR__ . '/db.php';
 date_default_timezone_set('America/New_York'); // required for time display

@@ -162,5 +162,5 @@ Captures saved from the app's Camera tab go to `data/captures/`. Copy them into
       inventory.py  upload client for the website API
       check.py    setup checker
     tests/        tests and saved DigiKey responses
-    references/   example captures, original printer code, current website UI
+    references/   example captures, copy of the inventory website
     deploy/       kiosk startup script
